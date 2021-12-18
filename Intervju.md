@@ -1,1 +1,1 @@
-Welcome to the rpr21-projekat-mkokor2 wiki!
+1. Da li korisnik treba imati korisnički račun da bi koristio ovu aplikaciju?

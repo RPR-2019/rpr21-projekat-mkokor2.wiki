@@ -5,6 +5,7 @@
 5. Da li korisnik treba imati mogućnost nastavka rada na nekom prethodno spremljenom rasporedu časova? 
 
 ***
+Odgovori na pitanja:
 1. Da. Potrebno je omogućiti registraciju i Login korisnika.
 2. Omogućiti korisniku da promijeni boju rasporeda, te promjenu postojećih i unos novih časova u raspored.
 3. Časovi posjeduju fiksno vrijeme. Nije moguć izlaz iz "okvira".

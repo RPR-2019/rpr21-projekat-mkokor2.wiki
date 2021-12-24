@@ -3,3 +3,10 @@
 3. Da li je vrijeme trajanja časa fiksno za bilo koji čas ili postoji mogućnost da neki časovi traju duže ili kraće od drugih?
 4. Da li korisnik treba imati mogućnost spremanja kreiranog rasporeda časova u vidu slike ili pdf dokumenta?
 5. Da li korisnik treba imati mogućnost nastavka rada na nekom prethodno spremljenom rasporedu časova? 
+
+***
+1. Da. Potrebno je omogućiti registraciju i Login korisnika.
+2. Omogućiti korisniku da promijeni boju rasporeda, te promjenu postojećih i unos novih časova u raspored.
+3. Časovi posjeduju fiksno vrijeme. Nije moguć izlaz iz "okvira".
+4. Korisniku je omogućeno kreiranje izvještaja na osnovu njegovog rasporeda.
+5. Da. Potrebno je omogućiti korisniku da edituje već spremljeni raspored.
